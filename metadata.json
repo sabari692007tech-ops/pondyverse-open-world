@@ -1,0 +1,6 @@
+{
+  "name": "PONDYVERSE – Open World Pondicherry",
+  "description": "Playable 3D open-world anime action-adventure game recreating Pondicherry (Puducherry), India with White Town, Rock Beach, Auroville, vehicles, NPCs, dynamic weather, and 100 progressive missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
